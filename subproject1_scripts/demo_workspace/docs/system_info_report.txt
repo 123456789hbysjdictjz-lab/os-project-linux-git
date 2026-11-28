@@ -1,0 +1,68 @@
+==========================================
+        SYSTEM INFORMATION REPORT         
+==========================================
+
+1. Current Logged-In User (whoami):
+root
+   -> Explanation: Displays the username of the currently active user.
+
+2. Current System Date and Time (date):
+Sat Nov 28 20:05:28 EET 2026
+   -> Explanation: Displays the current system date, time, and timezone.
+
+3. System Hostname (hostname):
+ADMIN-PC
+   -> Explanation: Displays the network name (hostname) of the machine.
+
+4. Current Working Directory (pwd):
+/root/os_project/subproject1_scripts
+   -> Explanation: Prints the full absolute path of the current directory.
+
+5. Disk Space Usage (df -h):
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.0G     0  2.0G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            2.0G  4.0K  2.0G   1% /mnt/wsl
+drivers         239G  157G   82G  66% /usr/lib/wsl/drivers
+/dev/sdd       1007G  7.8G  948G   1% /
+none            2.0G   84K  1.9G   1% /mnt/wslg
+none            2.0G     0  2.0G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            2.0G  824K  1.9G   1% /run
+none            2.0G     0  2.0G   0% /run/lock
+none            2.0G     0  2.0G   0% /run/shm
+none            2.0G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            2.0G   76K  1.9G   1% /mnt/wslg/doc
+C:\             239G  157G   82G  66% /mnt/c
+D:\             299G  2.7G  296G   1% /mnt/d
+snapfuse         21M   21M     0 100% /snap/astral-uv/1773
+snapfuse         21M   21M     0 100% /snap/astral-uv/1781
+snapfuse        530M  530M     0 100% /snap/code/268
+snapfuse        520M  520M     0 100% /snap/code/273
+snapfuse         64M   64M     0 100% /snap/core20/2866
+snapfuse         64M   64M     0 100% /snap/core20/2922
+snapfuse         67M   67M     0 100% /snap/core24/1643
+snapfuse         67M   67M     0 100% /snap/core24/2124
+snapfuse         50M   50M     0 100% /snap/snapd/26865
+snapfuse         45M   45M     0 100% /snap/snapd/28254
+tmpfs           390M   12K  390M   1% /run/user/0
+   -> Explanation: Reports total, used, and available disk space on mounted filesystems in human-readable units.
+
+6. Memory Usage (free -h):
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       378Mi       3.3Gi       3.0Mi       156Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+   -> Explanation: Displays total, used, and free RAM and swap memory in human-readable units.
+
+7. Running Processes Snapshot (ps aux | head -n 10):
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.3 167220 12288 ?        Ss   19:28   0:04 /lib/systemd/systemd --system --deserialize 63
+root           2  0.0  0.0   3120  2048 ?        Sl   19:28   0:00 /init
+root           7  0.0  0.0   3136  1816 ?        Sl   19:28   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          76  0.0  0.2  31456 11136 ?        S<s  19:28   0:00 /lib/systemd/systemd-journald
+root          99  0.0  0.1  23696  6400 ?        Ss   19:28   0:00 /lib/systemd/systemd-udevd
+root         112  0.0  0.0 152992  1408 ?        Ssl  19:28   0:00 snapfuse /var/lib/snapd/snaps/astral-uv_1773.snap /snap/astral-uv/1773 -o ro,nodev,allow_other,suid
+root         114  0.0  0.0 153124  1664 ?        Ssl  19:28   0:00 snapfuse /var/lib/snapd/snaps/astral-uv_1781.snap /snap/astral-uv/1781 -o ro,nodev,allow_other,suid
+root         124  0.0  0.0 152992  1408 ?        Ssl  19:28   0:00 snapfuse /var/lib/snapd/snaps/code_268.snap /snap/code/268 -o ro,nodev,allow_other,suid
+root         128  0.0  0.0 153652  1920 ?        Ssl  19:28   0:00 snapfuse /var/lib/snapd/snaps/code_273.snap /snap/code/273 -o ro,nodev,allow_other,suid
+   -> Explanation: Lists active running processes with their PID, CPU/memory usage, and command.
+

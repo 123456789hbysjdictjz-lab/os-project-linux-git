@@ -1,0 +1,11 @@
+2026-11-28 08:00:01 INFO User login succeeded: sara
+2026-11-28 08:05:12 ERROR Database connection failed
+2026-11-28 08:10:45 WARNING Disk usage reached 82%
+2026-11-28 08:15:30 INFO File uploaded: report.txt
+2026-11-28 08:20:11 ERROR Database connection failed
+2026-11-28 08:25:00 INFO Scheduled backup completed
+2026-11-28 08:30:19 ERROR Authentication timeout
+2026-11-28 08:35:44 WARNING High memory consumption
+2026-11-28 08:40:10 INFO User login succeeded: sara
+2026-11-28 08:45:55 ERROR Database connection failed
+2026-11-28 08:50:02 INFO Session closed
